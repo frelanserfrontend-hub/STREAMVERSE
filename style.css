@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #07070a;
+    color: #ffffff;
+    overflow-x: hidden;
+    padding-bottom: 40px;
+}
+
+/* NAVBAR STYLE */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(7, 7, 10, 0.9) 0%, rgba(7, 7, 10, 0) 100%);
+    transition: background 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: #07070a;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e90ff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: #b3b3b3;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.icon-btn {
+    font-size: 20px;
+    cursor: pointer;
+    color: #b3b3b3;
+    transition: color 0.3s;
+}
+
+.icon-btn:hover {
+    color: white;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.profile img {
+    border-radius: 50%;
+    border: 2px solid #1e90ff;
+}
+
+/* HERO BANNER */
+.hero {
+    height: 85vh;
+    background: linear-gradient(to right, rgba(7,7,10,0.9) 30%, rgba(7,7,10,0.2) 100%), 
+                url('https://via.placeholder.com/1920x1080/12121c/ffffff?text=The+Astral+Frontier+Background') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 6%;
+    position: relative;
+}
+
+.subtitle {
+    color: #1e90ff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.rating {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #e50914;
+}
+
+.rating i {
+    color: #ffbd3d;
+}
+
+.rating span {
+    color: white;
+    margin: 0 5px;
+}
+
+.genre-tag {
+    background: rgba(255,255,255,0.2);
+    padding: 2px 10px;
+    border-radius: 4px;
+}
+
+.synopsis {
+    max-width: 500px;
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn-primary {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: #1e90ff;
+    width: 24px;
+    border-radius: 4px;
+}
+
+/* SECTION GLOBAL UNIS */
+.section {
+    padding: 30px 6% 10px 6%;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.card-grid {
+    display: grid;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+}
+
+/* Scrollbarni chiroyli qilish */
+.card-grid::-webkit-scrollbar {
+    height: 6px;
+}
+.card-grid::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* KO'RISHNI DAVOM ETTIRISH */
+.continue-watching {
+    grid-template-columns: repeat(4, minmax(260px, 1fr));
+}
+
+.wide-card {
+    background: #12121a;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.wide-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.2);
+}
+
+.progress {
+    height: 100%;
+    background: #1e90ff;
+}
+
+.wide-card h3 {
+    font-size: 14px;
+    padding: 12px;
+    font-weight: 500;
+}
+
+/* FILMLAR POSTERLARI */
+.movie-posters {
+    grid-template-columns: repeat(6, minmax(160px, 1fr));
+}
+
+.poster-card {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.poster-card:hover {
+    transform: scale(1.05);
+}
+
+.poster-card img {
+    width: 100%;
+    border-radius: 8px;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.poster-card h3 {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.poster-card p {
+    font-size: 12px;
+    color: #808080;
+    margin-top: 2px;
+}
+
+.poster-card p i {
+    color: #ffbd3d;
+}
+
+/* JANRLAR */
+.genre-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.genre-card {
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #1e90ff 0%, #0f4c81 100%);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+    min-width: 120px;
+    text-align: center;
+}
+
+.genre-card:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* FOOTER STYLE */
+footer {
+    margin-top: 50px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #808080;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    color: #808080;
+}
+
+.footer-socials i {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.footer-socials i:hover {
+    color: white;
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamVerse - Premium Streaming Website</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-play-circle"></i> STREAMVERSE
+        </div>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#tv-shows">TV Shows</a>
+            <a href="#movies">Movies</a>
+            <a href="#new-popular">New & Popular</a>
+            <a href="#my-list">My List</a>
+        </nav>
+        <div class="nav-right">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search movies, shows...">
+            </div>
+            <i class="fa-regular fa-bell icon-btn"></i>
+            <div class="profile">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=40&h=40&q=8" alt="Profile" id="profile-img">
+                <span>Alex M.</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home" style="background: linear-gradient(to right, rgba(7,7,10,0.95) 30%, rgba(7,7,10,0.3) 100%), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;">
+        <div class="hero-content">
+            <p class="subtitle">PREMIUM STREAMING WEBSITE</p>
+            <h1 class="hero-title">THE ASTRAL FRONTIER</h1>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span>4.8</span> | <span>2021</span> | <span class="genre-tag">Sci-Fi</span>
+            </div>
+            <p class="synopsis">The the astral show synopsis it trie premium streaming movies, with convenient, high-quality visual stories and and to more.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="alert('Kino boshlanmoqda...')"><i class="fa-solid fa-play"></i> PLAY NOW</button>
+                <button class="btn btn-secondary" onclick="toggleMyList('The Astral Frontier')"><i class="fa-solid fa-plus"></i> MY LIST</button>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Continue Watching</h2>
+        <div class="card-grid continue-watching">
+            <div class="card wide-card" onclick="playVideo('The Sentinel Ep 6')">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&h=160&q=80" alt="The Sentinel">
+                    <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                </div>
+                <h3>The Sentinel Ep 6</h3>
+            </div>
+            <div class="card wide-card" onclick="playVideo('Arcane S1 E3')">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&h=160&q=80" alt="Arcane">
+                    <div class="progress-bar"><div class="progress" style="width: 45%;"></div></div>
+                </div>
+                <h3>Arcane S1 E3</h3>
+            </div>
+            <div class="card wide-card" onclick="playVideo('Foundation Ep 8')">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=300&h=160&q=80" alt="Foundation">
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <h3>Foundation Ep 8</h3>
+            </div>
+            <div class="card wide-card" onclick="playVideo('Cyberpunk E2')">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=300&h=160&q=80" alt="Cyberpunk">
+                    <div class="progress-bar"><div class="progress" style="width: 20%;"></div></div>
+                </div>
+                <h3>Cyberpunk E2</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="movies">
+        <h2 class="section-title">Trending Movies</h2>
+        <div class="card-grid movie-posters">
+            <div class="card poster-card" onclick="openDetails('Eclipse')">
+                <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=200&h=300&q=80" alt="Eclipse">
+                <h3>Eclipse</h3>
+                <p>2023 | <i class="fa-solid fa-star"></i> 4.5</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Iron Heart')">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=200&h=300&q=80" alt="Iron Heart">
+                <h3>Iron Heart</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.2</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Dune: Part II')">
+                <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=200&h=300&q=80" alt="Dune">
+                <h3>Dune: Part II</h3>
+                <p>2023 | <i class="fa-solid fa-star"></i> 4.9</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Nova')">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=200&h=300&q=80" alt="Nova">
+                <h3>Nova</h3>
+                <p>2023 | <i class="fa-solid fa-star"></i> 4.0</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('The Silent City')">
+                <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?auto=format&fit=crop&w=200&h=300&q=80" alt="The Silent City">
+                <h3>The Silent City</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.4</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Rise of Ages')">
+                <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=200&h=300&q=80" alt="Rise of Ages">
+                <h3>Rise of Ages</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.3</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="tv-shows">
+        <h2 class="section-title">New Release TV Shows</h2>
+        <div class="card-grid movie-posters">
+            <div class="card poster-card" onclick="openDetails('Reckoning')">
+                <img src="https://images.unsplash.com/photo-1505635552518-3448ff116af3?auto=format&fit=crop&w=200&h=300&q=80" alt="Reckoning">
+                <h3>Reckoning</h3>
+                <p>2023 | <i class="fa-solid fa-star"></i> 4.1</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Shadow Play')">
+                <img src="https://images.unsplash.com/photo-1500485035595-cbe6f645feb1?auto=format&fit=crop&w=200&h=300&q=80" alt="Shadow Play">
+                <h3>Shadow Play</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.6</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('The Depths')">
+                <img src="https://images.unsplash.com/photo-1583244532610-2a234e7c3eca?auto=format&fit=crop&w=200&h=300&q=80" alt="The Depths">
+                <h3>The Depths</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.5</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Stranger Things')">
+                <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=200&h=300&q=80" alt="Stranger Things">
+                <h3>Stranger Things</h3>
+                <p>2022 | <i class="fa-solid fa-star"></i> 4.9</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Astra')">
+                <img src="https://images.unsplash.com/photo-1447433589675-4adf56626997?auto=format&fit=crop&w=200&h=300&q=80" alt="Astra">
+                <h3>Astra</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.2</p>
+            </div>
+            <div class="card poster-card" onclick="openDetails('Odyssey')">
+                <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=200&h=300&q=80" alt="Odyssey">
+                <h3>Odyssey</h3>
+                <p>2021 | <i class="fa-solid fa-star"></i> 4.3</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Popular Genres</h2>
+        <div class="genre-grid">
+            <div class="genre-card" onclick="filterGenre('Sci-Fi')">Sci-Fi</div>
+            <div class="genre-card" onclick="filterGenre('Action')">Action</div>
+            <div class="genre-card" onclick="filterGenre('Drama')">Drama</div>
+            <div class="genre-card" onclick="filterGenre('Fantasy')">Fantasy</div>
+            <div class="genre-card" onclick="filterGenre('Comedy')">Comedy</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#" onclick="alert('Account Settings')">Account</a>
+            <a href="#" onclick="alert('Help Center')">Help Center</a>
+            <a href="#" onclick="alert('Terms of Use')">Terms</a>
+            <a href="#" onclick="alert('Privacy Policy')">Privacy</a>
+        </div>
+        <div class="footer-socials">
+            <i class="fa-brands fa-facebook" onclick="window.open('https://facebook.com')"></i>
+            <i class="fa-brands fa-twitter" onclick="window.open('https://twitter.com')"></i>
+            <i class="fa-brands fa-instagram" onclick="window.open('https://instagram.com')"></i>
+            <i class="fa-brands fa-youtube" onclick="window.open('https://youtube.com')"></i>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
